@@ -1,0 +1,16 @@
+# Local configuration
+config.php
+
+# Generated catalog
+output/products.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
